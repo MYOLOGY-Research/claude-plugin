@@ -1,0 +1,20 @@
+{
+  "name": "myology",
+  "version": "0.7.0",
+  "description": "Grade how strong a study is, and check claims about drugs and supplements against FDA labels and PubMed, through Myology's hosted MCP server.",
+  "author": {
+    "name": "Myology",
+    "url": "https://myology.fyi"
+  },
+  "homepage": "https://myology.fyi",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://myology.fyi/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "pharmacology",
+    "evidence",
+    "pubmed",
+    "fda",
+    "mcp"
+  ]
+}

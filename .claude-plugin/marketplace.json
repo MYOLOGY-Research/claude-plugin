@@ -1,0 +1,15 @@
+{
+  "name": "myology",
+  "description": "Myology's Claude plugin: grade study strength and check drug and supplement claims against FDA labels and PubMed.",
+  "owner": {
+    "name": "Myology",
+    "url": "https://myology.fyi"
+  },
+  "plugins": [
+    {
+      "name": "myology",
+      "source": "./",
+      "description": "Connect Claude to Myology's hosted MCP server. Nothing to install or run."
+    }
+  ]
+}

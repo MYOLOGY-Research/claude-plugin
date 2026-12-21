@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "myology": {
+      "type": "http",
+      "url": "https://myology.fyi/mcp"
+    }
+  }
+}
