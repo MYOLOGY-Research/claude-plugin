@@ -9,7 +9,7 @@
     {
       "name": "myology",
       "source": "./",
-      "description": "Connect Claude to Myology's hosted MCP server. Nothing to install or run."
+      "description": "Connect Claude to Myology's hosted MCP server. Nothing runs on your computer."
     }
   ]
 }

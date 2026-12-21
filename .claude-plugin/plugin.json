@@ -1,6 +1,6 @@
 {
   "name": "myology",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Grade how strong a study is, and check claims about drugs and supplements against FDA labels and PubMed, through Myology's hosted MCP server.",
   "author": {
     "name": "Myology",
