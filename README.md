@@ -1,6 +1,10 @@
+![Myology: grade the study, not the headline](assets/banner.png)
+
 # Myology for Claude
 
 Connects Claude to Myology's hosted MCP server at `https://myology.fyi/mcp`, so Claude can grade how strong a study is and check claims about drugs and supplements against FDA labels and PubMed. Nothing runs on your computer, and no account or sign-in is needed.
+
+[![Watch the 30-second Myology video](assets/hero.gif)](https://youtu.be/qrHkoRd3sIw)
 
 ## What it adds
 
