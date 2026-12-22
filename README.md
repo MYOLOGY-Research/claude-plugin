@@ -1,10 +1,32 @@
-![Myology: grade the study, not the headline](assets/banner.png)
+![Myology: five free tools, no sign-in](assets/hero.png)
 
 # Myology for Claude
 
 Connects Claude to Myology's hosted MCP server at `https://myology.fyi/mcp`, so Claude can grade how strong a study is and check claims about drugs and supplements against FDA labels and PubMed. Nothing runs on your computer, and no account or sign-in is needed.
 
-[![Watch the 30-second Myology video](assets/hero.gif)](https://youtu.be/qrHkoRd3sIw)
+![Myology grading the evidence for creatine](assets/demo.webp)
+
+## Examples
+
+![Is MOTS-c as well studied as tirzepatide for weight loss?](assets/1-pair.png)
+
+*"Is MOTS-c as well studied as tirzepatide for weight loss?"*
+
+![What research is there on caffeine and endurance performance?](assets/2-papers.png)
+
+*"What research is there on caffeine and endurance performance?"*
+
+![Is it true that testosterone causes acne, baldness and gray hair?](assets/3-claim.png)
+
+*"Is it true that testosterone causes acne, baldness and gray hair?"*
+
+![How would you grade the same finding from a cell study, a mouse study, a case report, an observational study and a meta-analysis?](assets/4-kinds.png)
+
+*"How would you grade the same finding from a cell study, a mouse study, a case report, an observational study and a meta-analysis?"*
+
+![Is metformin in Myology's library?](assets/5-library.png)
+
+*"Is metformin in Myology's library?"*
 
 ## What it adds
 
